@@ -1,0 +1,14 @@
+{
+ "id": "machine-seated-row", "loop": true, "frameStart": 1,
+ "rig": "Press controls", "root": "object:CTL_body_root",
+ "bones": {"Upper arm.L": "bone:Upper arm.L", "Forearm.L": "bone:Forearm.L", "Hand.L": "bone:Hand.L", "Upper arm.R": "bone:Upper arm.R", "Forearm.R": "bone:Forearm.R", "Hand.R": "bone:Hand.R"},
+ "morph": [{"channel": "chest", "object": "Chest.L", "key": 1}],
+ "activation": [
+  {"channel": "latissimus-dorsi", "object": "Activation controls", "property": "hevy_act_lats"},
+  {"channel": "trapezius", "object": "Activation controls", "property": "hevy_act_upper_back"},
+  {"channel": "biceps-brachii", "object": "Activation controls", "property": "hevy_act_biceps"}],
+ "equipment": {"type": "machine", "objects": {"machine": "world", "weight-stack": "object:KIT_weight-stack", "cable": "object:KIT_cable", "cable.L": "object:KIT_cable.L", "cable.R": "object:KIT_cable.R", "cable-junction": "object:KIT_cable-junction", "machine-handle.L": "bone:Hand.L", "machine-handle.R": "bone:Hand.R"}},
+ "grips": {"L": {"type": "neutral", "object": "machine-handle.L", "frame": "bone:Hand.L", "offset": [0, 0, 0], "contact": 1},
+           "R": {"type": "neutral", "object": "machine-handle.R", "frame": "bone:Hand.R", "offset": [0, 0, 0], "contact": 1}},
+ "phases": [[0, "Pulling"], [1.3396, "Squeeze"], [1.632, "Returning"]]
+}

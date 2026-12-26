@@ -1,0 +1,6 @@
+{
+  "fixture": "APP-05 synthetic workout: the seven sample entries plus one lift with no motion. Synthetic test data; it carries a set count only, no reps or weights.",
+  "unknown": {"id": "app05-cable-crossover-no-motion", "title": "Cable Crossover", "detail": "Cable", "sets": 2},
+  "unknownIdNotInCatalog": "app05-id-that-is-not-in-any-catalog",
+  "expectedNotice": "Animation unavailable"
+}

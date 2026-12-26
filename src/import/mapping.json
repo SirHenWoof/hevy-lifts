@@ -1,0 +1,14 @@
+{
+  "version": 1,
+  "note": "Exact Hevy movement variant -> stable exercise ID. Titles include the equipment variant; a different variant (e.g. Barbell instead of Dumbbell) must NOT match. templateIds is intentionally empty: Hevy's official spec only gives illustrative exercise_template_id examples, so no ID for these seven lifts is verified. Add only IDs verified from a user-approved GET /v1/exercise_templates read.",
+  "templateIds": {},
+  "titles": {
+    "Stretching": "stretching",
+    "Shoulder Press (Dumbbell)": "dumbbell-shoulder-press",
+    "Incline Bench Press (Dumbbell)": "dumbbell-incline-bench-press",
+    "Bicep Curl (Dumbbell)": "dumbbell-bicep-curl",
+    "Bench Press (Dumbbell)": "dumbbell-bench-press",
+    "Triceps Rope Pushdown": "triceps-rope-pushdown",
+    "Seated Row (Machine)": "machine-seated-row"
+  }
+}

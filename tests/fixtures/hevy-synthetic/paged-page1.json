@@ -1,0 +1,49 @@
+{
+  "_synthetic": "Hand-authored synthetic fixture. Not real Hevy data and not a live response. Shaped after the GET /v1/workouts 200 schema {page, page_count, workouts} and components.schemas Workout/Exercise/Set. Every Set carries all eight spec keys, many null. All IDs (SYNTH-*), titles, times and numbers are invented; exercise_template_id values are placeholders, not verified Hevy template IDs.",
+  "page": 1,
+  "page_count": 2,
+  "workouts": [
+    {
+      "id": "synthetic-paged-w1",
+      "title": "Synthetic Paged Upper",
+      "routine_id": null,
+      "description": null,
+      "start_time": "2026-01-13T18:00:00Z",
+      "end_time": "2026-01-13T19:05:00Z",
+      "updated_at": "2026-01-13T19:06:00Z",
+      "created_at": "2026-01-13T19:06:00Z",
+      "media": [],
+      "exercises": [
+        { "index": 0, "title": "Stretching", "notes": null, "pinned_notes": [], "exercise_template_id": "SYNTH-P-STRETCH", "superset_id": null, "sets": [
+          { "index": 0, "type": "normal", "weight_kg": null, "reps": null, "distance_meters": null, "duration_seconds": 240, "rpe": null, "custom_metric": null } ] },
+        { "index": 1, "title": "Incline Bench Press (Dumbbell)", "notes": null, "pinned_notes": [], "exercise_template_id": "SYNTH-P-INCLINE", "superset_id": null, "sets": [
+          { "index": 0, "type": "warmup", "weight_kg": 11, "reps": 12, "distance_meters": null, "duration_seconds": null, "rpe": null, "custom_metric": null },
+          { "index": 1, "type": "normal", "weight_kg": 17.5, "reps": 9, "distance_meters": null, "duration_seconds": null, "rpe": 8.5, "custom_metric": null },
+          { "index": 2, "type": "dropset", "weight_kg": 13, "reps": null, "distance_meters": null, "duration_seconds": null, "rpe": null, "custom_metric": null } ] },
+        { "index": 2, "title": "Seated Row (Machine)", "notes": null, "pinned_notes": [], "exercise_template_id": "SYNTH-P-ROW", "superset_id": 1, "sets": [
+          { "index": 0, "type": "normal", "weight_kg": 41, "reps": 11, "distance_meters": null, "duration_seconds": null, "rpe": 7, "custom_metric": null } ] },
+        { "index": 3, "title": "Seated Row (Machine)", "notes": null, "pinned_notes": [], "exercise_template_id": "SYNTH-P-ROW", "superset_id": 1, "sets": [
+          { "index": 0, "type": "failure", "weight_kg": 43, "reps": 7, "distance_meters": null, "duration_seconds": null, "rpe": 10, "custom_metric": null } ] }
+      ]
+    },
+    {
+      "id": "synthetic-paged-w2",
+      "title": "Synthetic Paged Cardio",
+      "routine_id": null,
+      "description": null,
+      "start_time": "2026-01-11T07:30:00Z",
+      "end_time": "2026-01-11T08:10:00Z",
+      "updated_at": "2026-01-11T08:11:00Z",
+      "created_at": "2026-01-11T08:11:00Z",
+      "media": [],
+      "exercises": [
+        { "index": 0, "title": "Synthetic Rowing Machine", "notes": null, "pinned_notes": [], "exercise_template_id": "SYNTH-P-ERG", "superset_id": null, "sets": [
+          { "index": 0, "type": "normal", "weight_kg": null, "reps": null, "distance_meters": 1800, "duration_seconds": 480, "rpe": null, "custom_metric": null } ] },
+        { "index": 1, "title": "Synthetic Stair Machine", "notes": null, "pinned_notes": [], "exercise_template_id": "SYNTH-P-STAIR", "superset_id": null, "sets": [
+          { "index": 0, "type": "normal", "weight_kg": null, "reps": null, "distance_meters": null, "duration_seconds": 600, "rpe": null, "custom_metric": 33 } ] },
+        { "index": 2, "title": "Bench Press (Dumbbell)", "notes": null, "pinned_notes": [], "exercise_template_id": "SYNTH-P-BENCH", "superset_id": null, "sets": [
+          { "index": 0, "type": "normal", "weight_kg": 21, "reps": 8, "distance_meters": null, "duration_seconds": null, "rpe": null, "custom_metric": null } ] }
+      ]
+    }
+  ]
+}

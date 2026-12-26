@@ -1,0 +1,43 @@
+{
+  "fixture": "APP-05 synthetic workout: the seven sample entries plus duplicate entries that reuse an existing stable id. Synthetic test data, not a recorded workout.",
+  "appended": {
+    "comment": "Legacy motion indices 0-6 stay in place; incline repeated at the end with a different set count.",
+    "order": [
+      "machine-seated-row",
+      "triceps-rope-pushdown",
+      "dumbbell-incline-bench-press",
+      "dumbbell-shoulder-press",
+      "dumbbell-bench-press",
+      "dumbbell-bicep-curl",
+      "stretching",
+      "dumbbell-incline-bench-press"
+    ],
+    "setsOverride": {
+      "7": 2
+    },
+    "duplicateId": "dumbbell-incline-bench-press",
+    "duplicateIndices": [
+      2,
+      7
+    ]
+  },
+  "reordered": {
+    "comment": "Duplicate bench inserted at position 1, shifting every later entry. Prompt requires duplicates and reordering to work.",
+    "order": [
+      "machine-seated-row",
+      "dumbbell-bench-press",
+      "triceps-rope-pushdown",
+      "dumbbell-incline-bench-press",
+      "dumbbell-shoulder-press",
+      "dumbbell-bench-press",
+      "dumbbell-bicep-curl",
+      "stretching"
+    ],
+    "setsOverride": {},
+    "duplicateId": "dumbbell-bench-press",
+    "duplicateIndices": [
+      1,
+      5
+    ]
+  }
+}

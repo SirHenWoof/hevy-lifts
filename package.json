@@ -1,0 +1,17 @@
+{
+  "name": "hevy-lifts",
+  "private": true,
+  "version": "1.0.0",
+  "license": "MIT",
+  "description": "Choose a muscle to see its lifts in 3D, or go through a Hevy workout in order.",
+  "engines": { "node": ">=18" },
+  "scripts": {
+    "build": "node tools/build.cjs",
+    "build:full": "node tools/build.cjs --full",
+    "test": "node tests/model.cjs && node tests/viewer.cjs",
+    "test:viewer-app": "node tests/viewer-mobile.cjs && node tests/viewer-filters.cjs && node tests/viewer-resume.cjs",
+    "start": "node server/hevy-server.cjs",
+    "test:site": "node tests/site.cjs",
+    "test:viewer-browser": "node tests/viewer-mobile.cjs --browser"
+  }
+}

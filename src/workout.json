@@ -1,0 +1,576 @@
+{
+  "title": "Sample upper body",
+  "exercises": [
+    {
+      "id": "machine-seated-row",
+      "entryId": "e1",
+      "title": "Seated Row",
+      "detail": "Machine",
+      "sets": 3,
+      "parts": [
+        "Lats",
+        "Upper back",
+        "Biceps"
+      ],
+      "duration": 3.4,
+      "labels": [
+        "Angle",
+        "Side",
+        "Back"
+      ],
+      "states": [
+        "Pulling",
+        "Squeeze",
+        "Returning"
+      ],
+      "start": 0.39,
+      "views": [
+        [
+          -29,
+          10,
+          0,
+          0.22,
+          1.01,
+          1.71
+        ],
+        [
+          0,
+          1,
+          0,
+          0.548,
+          0.765,
+          2.31
+        ],
+        [
+          -90,
+          7,
+          0,
+          0,
+          1.036,
+          1.53
+        ]
+      ]
+    },
+    {
+      "id": "triceps-rope-pushdown",
+      "entryId": "e2",
+      "title": "Triceps Rope Pushdown",
+      "detail": "Cable",
+      "sets": 2,
+      "parts": [
+        "Triceps",
+        "Forearms",
+        "Core"
+      ],
+      "duration": 3,
+      "labels": [
+        "Angle",
+        "Side",
+        "Front"
+      ],
+      "states": [
+        "Extending",
+        "Hold",
+        "Returning"
+      ],
+      "start": 0.36,
+      "views": [
+        [
+          -22,
+          5,
+          0,
+          0.19,
+          1.34,
+          1.77
+        ],
+        [
+          0,
+          0,
+          0,
+          0.47,
+          1.075,
+          3.11
+        ],
+        [
+          48,
+          4,
+          0,
+          0.1,
+          1.34,
+          1.79
+        ]
+      ]
+    },
+    {
+      "id": "dumbbell-incline-bench-press",
+      "entryId": "e3",
+      "title": "Incline Bench Press",
+      "detail": "Dumbbell",
+      "sets": 2,
+      "parts": [
+        "Upper chest",
+        "Front delts",
+        "Triceps"
+      ],
+      "duration": 3,
+      "labels": [
+        "Angle",
+        "Side",
+        "Front"
+      ],
+      "states": [
+        "Lowering",
+        "Bottom",
+        "Pressing"
+      ],
+      "start": 0.7,
+      "views": [
+        [
+          90,
+          58,
+          0,
+          -0.12,
+          0.928,
+          1.56
+        ],
+        [
+          4,
+          0,
+          0,
+          0.127,
+          0.78,
+          2.33
+        ],
+        [
+          90,
+          14,
+          0,
+          -0.1,
+          1.052,
+          1.76
+        ]
+      ]
+    },
+    {
+      "id": "dumbbell-shoulder-press",
+      "entryId": "e4",
+      "title": "Shoulder Press",
+      "detail": "Dumbbell",
+      "sets": 3,
+      "parts": [
+        "Delts",
+        "Triceps",
+        "Upper chest"
+      ],
+      "duration": 3,
+      "labels": [
+        "Front",
+        "Side",
+        "Angle"
+      ],
+      "states": [
+        "Pressing",
+        "Top",
+        "Lowering"
+      ],
+      "start": 0.16,
+      "views": [
+        [
+          90,
+          16,
+          0,
+          0.03,
+          1.706,
+          1.92
+        ],
+        [
+          0,
+          0,
+          0,
+          0.02,
+          1.71,
+          1.95
+        ],
+        [
+          45,
+          9,
+          0,
+          0.02,
+          1.71,
+          1.98
+        ]
+      ]
+    },
+    {
+      "id": "dumbbell-bench-press",
+      "entryId": "e5",
+      "title": "Bench Press",
+      "detail": "Dumbbell",
+      "sets": 3,
+      "parts": [
+        "Chest",
+        "Front delts",
+        "Triceps"
+      ],
+      "duration": 3,
+      "labels": [
+        "Overhead",
+        "Side",
+        "Front"
+      ],
+      "start": 0.7,
+      "views": [
+        [
+          90,
+          109.5,
+          0,
+          -0.223,
+          0.615,
+          1.39
+        ],
+        [
+          -24,
+          0,
+          0,
+          0.143,
+          0.667,
+          2.044
+        ],
+        [
+          90,
+          41,
+          0,
+          0,
+          0.933,
+          1.58
+        ]
+      ]
+    },
+    {
+      "id": "dumbbell-bicep-curl",
+      "entryId": "e6",
+      "title": "Bicep Curl",
+      "detail": "Dumbbell",
+      "sets": 2,
+      "parts": [
+        "Biceps",
+        "Brachialis",
+        "Forearms"
+      ],
+      "duration": 3,
+      "labels": [
+        "Angle",
+        "Side",
+        "Front"
+      ],
+      "states": [
+        "Curling",
+        "Top",
+        "Lowering"
+      ],
+      "start": 0.31,
+      "views": [
+        [
+          34,
+          4,
+          0,
+          0.07,
+          1.334,
+          1.79
+        ],
+        [
+          0,
+          0,
+          0,
+          0.13,
+          1.334,
+          1.79
+        ],
+        [
+          90,
+          0,
+          0,
+          0.05,
+          1.334,
+          1.79
+        ]
+      ]
+    },
+    {
+      "id": "stretching",
+      "entryId": "e7",
+      "title": "Stretching",
+      "detail": "Standing chest opener",
+      "sets": 1,
+      "parts": [
+        "Chest",
+        "Front delts",
+        "Biceps"
+      ],
+      "duration": 5,
+      "labels": [
+        "Front",
+        "Side",
+        "Above"
+      ],
+      "states": [
+        "Opening",
+        "Hold",
+        "Closing"
+      ],
+      "start": 0.47,
+      "views": [
+        [
+          90,
+          7,
+          0,
+          0.03,
+          1.46,
+          1.94
+        ],
+        [
+          0,
+          5,
+          0,
+          0.21,
+          1.45,
+          1.62
+        ],
+        [
+          90,
+          63,
+          0,
+          0.1,
+          1.47,
+          1.94
+        ]
+      ]
+    }
+  ],
+  "schemaVersion": 2,
+  "units": {
+    "time": "seconds",
+    "distance": "meters",
+    "weight": "kilograms",
+    "forwardAxis": "+Y"
+  },
+  "channels": "parts[0..2] are muscle channel groups 1..3; group 0 is neutral",
+  "catalog": {
+    "stretching": {
+      "motionIndex": 0,
+      "category": "stretching",
+      "equipment": [
+        "none"
+      ],
+      "primaryMuscles": [
+        "chest"
+      ],
+      "assistingMuscles": [
+        "shoulders",
+        "biceps"
+      ]
+    },
+    "dumbbell-shoulder-press": {
+      "motionIndex": 1,
+      "category": "strength",
+      "equipment": [
+        "dumbbells"
+      ],
+      "primaryMuscles": [
+        "shoulders"
+      ],
+      "assistingMuscles": [
+        "triceps",
+        "chest"
+      ]
+    },
+    "dumbbell-incline-bench-press": {
+      "motionIndex": 2,
+      "category": "strength",
+      "equipment": [
+        "dumbbells",
+        "incline bench"
+      ],
+      "primaryMuscles": [
+        "chest"
+      ],
+      "assistingMuscles": [
+        "shoulders",
+        "triceps"
+      ]
+    },
+    "dumbbell-bicep-curl": {
+      "motionIndex": 3,
+      "category": "strength",
+      "equipment": [
+        "dumbbells"
+      ],
+      "primaryMuscles": [
+        "biceps"
+      ],
+      "assistingMuscles": [
+        "brachialis",
+        "forearms"
+      ]
+    },
+    "dumbbell-bench-press": {
+      "motionIndex": 4,
+      "category": "strength",
+      "equipment": [
+        "dumbbells",
+        "flat bench"
+      ],
+      "primaryMuscles": [
+        "chest"
+      ],
+      "assistingMuscles": [
+        "shoulders",
+        "triceps"
+      ]
+    },
+    "triceps-rope-pushdown": {
+      "motionIndex": 5,
+      "category": "strength",
+      "equipment": [
+        "cable stack",
+        "rope attachment"
+      ],
+      "primaryMuscles": [
+        "triceps"
+      ],
+      "assistingMuscles": [
+        "forearms",
+        "core"
+      ]
+    },
+    "machine-seated-row": {
+      "motionIndex": 6,
+      "category": "strength",
+      "equipment": [
+        "seated row machine"
+      ],
+      "primaryMuscles": [
+        "lats"
+      ],
+      "assistingMuscles": [
+        "upper-back",
+        "biceps"
+      ]
+    }
+  },
+  "entries": [
+    {
+      "entryId": "e1",
+      "exerciseId": "machine-seated-row",
+      "title": "Seated Row (Machine)",
+      "sets": [
+        {
+          "setId": "e1-s1",
+          "index": 1
+        },
+        {
+          "setId": "e1-s2",
+          "index": 2
+        },
+        {
+          "setId": "e1-s3",
+          "index": 3
+        }
+      ]
+    },
+    {
+      "entryId": "e2",
+      "exerciseId": "triceps-rope-pushdown",
+      "title": "Triceps Rope Pushdown",
+      "sets": [
+        {
+          "setId": "e2-s1",
+          "index": 1
+        },
+        {
+          "setId": "e2-s2",
+          "index": 2
+        }
+      ]
+    },
+    {
+      "entryId": "e3",
+      "exerciseId": "dumbbell-incline-bench-press",
+      "title": "Incline Bench Press (Dumbbell)",
+      "sets": [
+        {
+          "setId": "e3-s1",
+          "index": 1
+        },
+        {
+          "setId": "e3-s2",
+          "index": 2
+        }
+      ]
+    },
+    {
+      "entryId": "e4",
+      "exerciseId": "dumbbell-shoulder-press",
+      "title": "Shoulder Press (Dumbbell)",
+      "sets": [
+        {
+          "setId": "e4-s1",
+          "index": 1
+        },
+        {
+          "setId": "e4-s2",
+          "index": 2
+        },
+        {
+          "setId": "e4-s3",
+          "index": 3
+        }
+      ]
+    },
+    {
+      "entryId": "e5",
+      "exerciseId": "dumbbell-bench-press",
+      "title": "Bench Press (Dumbbell)",
+      "sets": [
+        {
+          "setId": "e5-s1",
+          "index": 1
+        },
+        {
+          "setId": "e5-s2",
+          "index": 2
+        },
+        {
+          "setId": "e5-s3",
+          "index": 3
+        }
+      ]
+    },
+    {
+      "entryId": "e6",
+      "exerciseId": "dumbbell-bicep-curl",
+      "title": "Bicep Curl (Dumbbell)",
+      "sets": [
+        {
+          "setId": "e6-s1",
+          "index": 1
+        },
+        {
+          "setId": "e6-s2",
+          "index": 2
+        }
+      ]
+    },
+    {
+      "entryId": "e7",
+      "exerciseId": "stretching",
+      "title": "Stretching",
+      "sets": [
+        {
+          "setId": "e7-s1",
+          "index": 1
+        }
+      ]
+    }
+  ]
+}

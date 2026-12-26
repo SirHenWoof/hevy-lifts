@@ -1,0 +1,16 @@
+{
+  "_synthetic": "Hand-authored synthetic fixture. Not real Hevy data. Same lifts in a different order; titles vary in case/spacing to exercise the normalized-title fallback.",
+  "workouts": [
+    {
+      "id": "synthetic-reordered",
+      "title": "Synthetic Reordered",
+      "exercises": [
+        { "index": 0, "title": "seated row (machine)", "sets": [ { "index": 0, "reps": 10, "weight_kg": 40 } ] },
+        { "index": 1, "title": "Triceps  Rope   Pushdown", "sets": [ { "index": 0, "reps": 12, "weight_kg": 20 } ] },
+        { "index": 2, "title": "Bench Press (Dumbbell)", "sets": [ { "index": 0, "reps": 10, "weight_kg": 20 } ] },
+        { "index": 3, "title": "SHOULDER PRESS (DUMBBELL)", "sets": [ { "index": 0, "reps": 10, "weight_kg": 12 } ] },
+        { "index": 4, "title": "Stretching", "sets": [ { "index": 0, "duration_seconds": 120 } ] }
+      ]
+    }
+  ]
+}

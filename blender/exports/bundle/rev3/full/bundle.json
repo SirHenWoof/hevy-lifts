@@ -1,0 +1,787 @@
+{
+ "schema": "hevy-clips/1",
+ "quality": "full",
+ "fps": 30,
+ "units": {
+  "time": "s",
+  "length": "m"
+ },
+ "axes": "blender-world: Z up, right-handed, meters (same space as src/geom.js and viewMatrix)",
+ "interpolation": "linear",
+ "matrix": "affine 3x4, column-major: x-axis xyz, y-axis xyz, z-axis xyz, translation xyz",
+ "generator": {
+  "tool": "blender/export_bundle.py assemble"
+ },
+ "clipsData": {
+  "file": "clips.bin",
+  "encoding": "float32le",
+  "bytes": 390796,
+  "sha256": "91d97b2589e7253f95b0e2af81cabe80a2060751eae5da950d86750e5428a8cc"
+ },
+ "mesh": {
+  "format": "hevy-asset/legacy",
+  "asset": "asset.b64",
+  "names": "names.json",
+  "assetSha256": "cfedbdd21ac8dbc27f24c9d2d38ee964507668d79721d82633d6aae4007792ae",
+  "namesSha256": "3b07b526e5d5891c061c9a3814f3abbd2fb6e005ae365a883bebaba354d1eb27",
+  "parts": 259,
+  "legacyPoses": {
+   "samples": 91,
+   "width": 76,
+   "clip": "dumbbell-bench-press"
+  },
+  "bindings": {
+   "bench": [
+    "Bench | Upholstery",
+    "Bench | Frame"
+   ],
+   "dumbbell.L": [
+    "Dumbbell | L • plates & handle"
+   ],
+   "dumbbell.R": [
+    "Dumbbell | R • plates & handle"
+   ]
+  }
+ },
+ "clips": [
+  {
+   "id": "stretching",
+   "duration": 5,
+   "samples": 151,
+   "loop": true,
+   "source": {
+    "kind": "blender",
+    "file": "stretching.blend (outside project)",
+    "frameStart": 1,
+    "blender": "4.3.2",
+    "blendSha256": "7974a97e421764e1ee67badf91f798c073122be0dd801df2d97858b3d32dbb85"
+   },
+   "equipment": {
+    "type": "none",
+    "objects": []
+   },
+   "grips": {
+    "L": {
+     "type": "open",
+     "object": null
+    },
+    "R": {
+     "type": "open",
+     "object": null
+    }
+   },
+   "groupChannels": [
+    "pectoralis-major",
+    "deltoid",
+    "biceps-brachii"
+   ],
+   "phases": [
+    [
+     0,
+     "Opening"
+    ],
+    [
+     1.6,
+     "Hold"
+    ],
+    [
+     3.3000000000000003,
+     "Closing"
+    ]
+   ],
+   "tracks": {
+    "bones": {
+     "offset": 0,
+     "width": 84,
+     "stride": 12,
+     "channels": [
+      "root",
+      "Upper arm.L",
+      "Forearm.L",
+      "Hand.L",
+      "Upper arm.R",
+      "Forearm.R",
+      "Hand.R"
+     ]
+    },
+    "morph": {
+     "offset": 50736,
+     "width": 1,
+     "stride": 1,
+     "channels": [
+      "chest"
+     ]
+    },
+    "activation": {
+     "offset": 51340,
+     "width": 3,
+     "stride": 1,
+     "channels": [
+      "pectoralis-major",
+      "deltoid",
+      "biceps-brachii"
+     ]
+    },
+    "grips": {
+     "offset": 53152,
+     "width": 8,
+     "stride": 4,
+     "channels": [
+      "L",
+      "R"
+     ]
+    },
+    "equipment": {
+     "offset": 57984,
+     "width": 0,
+     "stride": 12,
+     "channels": []
+    }
+   }
+  },
+  {
+   "id": "dumbbell-shoulder-press",
+   "duration": 3,
+   "samples": 91,
+   "loop": true,
+   "source": {
+    "kind": "blender",
+    "file": "dumbbell-shoulder-press.blend (outside project)",
+    "frameStart": 1,
+    "blender": "4.3.2",
+    "blendSha256": "646768c8cf14ddea755cd14cb447312d140276889b3a06d83bbc1654b3d6b365"
+   },
+   "equipment": {
+    "type": "dumbbell",
+    "objects": [
+     "dumbbell.L",
+     "dumbbell.R"
+    ]
+   },
+   "grips": {
+    "L": {
+     "type": "pronated",
+     "object": "dumbbell.L"
+    },
+    "R": {
+     "type": "pronated",
+     "object": "dumbbell.R"
+    }
+   },
+   "groupChannels": [
+    "deltoid",
+    "triceps-brachii",
+    "pectoralis-major"
+   ],
+   "phases": [
+    [
+     0,
+     "Pressing"
+    ],
+    [
+     1.182,
+     "Top"
+    ],
+    [
+     1.44,
+     "Lowering"
+    ]
+   ],
+   "tracks": {
+    "bones": {
+     "offset": 57984,
+     "width": 84,
+     "stride": 12,
+     "channels": [
+      "root",
+      "Upper arm.L",
+      "Forearm.L",
+      "Hand.L",
+      "Upper arm.R",
+      "Forearm.R",
+      "Hand.R"
+     ]
+    },
+    "morph": {
+     "offset": 88560,
+     "width": 1,
+     "stride": 1,
+     "channels": [
+      "chest"
+     ]
+    },
+    "activation": {
+     "offset": 88924,
+     "width": 3,
+     "stride": 1,
+     "channels": [
+      "deltoid",
+      "triceps-brachii",
+      "pectoralis-major"
+     ]
+    },
+    "grips": {
+     "offset": 90016,
+     "width": 8,
+     "stride": 4,
+     "channels": [
+      "L",
+      "R"
+     ]
+    },
+    "equipment": {
+     "offset": 92928,
+     "width": 24,
+     "stride": 12,
+     "channels": [
+      "dumbbell.L",
+      "dumbbell.R"
+     ]
+    }
+   }
+  },
+  {
+   "id": "dumbbell-incline-bench-press",
+   "duration": 3,
+   "samples": 91,
+   "loop": true,
+   "source": {
+    "kind": "blender",
+    "file": "dumbbell-incline-bench-press.blend (outside project)",
+    "frameStart": 1,
+    "blender": "4.3.2",
+    "blendSha256": "b2b8c56eb1c75474d788e1181f2271caa39616dcf16308f2ab1ccbe66e75e168"
+   },
+   "equipment": {
+    "type": "dumbbell",
+    "objects": [
+     "dumbbell.L",
+     "dumbbell.R",
+     "bench-incline"
+    ]
+   },
+   "grips": {
+    "L": {
+     "type": "pronated",
+     "object": "dumbbell.L"
+    },
+    "R": {
+     "type": "pronated",
+     "object": "dumbbell.R"
+    }
+   },
+   "groupChannels": [
+    "pectoralis-major-clavicular",
+    "deltoid",
+    "triceps-brachii",
+    "pectoralis-major-sternal"
+   ],
+   "phases": [
+    [
+     0,
+     "Lowering"
+    ],
+    [
+     1.56,
+     "Bottom"
+    ],
+    [
+     1.77,
+     "Pressing"
+    ]
+   ],
+   "tracks": {
+    "bones": {
+     "offset": 101664,
+     "width": 84,
+     "stride": 12,
+     "channels": [
+      "root",
+      "Upper arm.L",
+      "Forearm.L",
+      "Hand.L",
+      "Upper arm.R",
+      "Forearm.R",
+      "Hand.R"
+     ]
+    },
+    "morph": {
+     "offset": 132240,
+     "width": 1,
+     "stride": 1,
+     "channels": [
+      "chest"
+     ]
+    },
+    "activation": {
+     "offset": 132604,
+     "width": 4,
+     "stride": 1,
+     "channels": [
+      "pectoralis-major-clavicular",
+      "deltoid",
+      "triceps-brachii",
+      "pectoralis-major-sternal"
+     ]
+    },
+    "grips": {
+     "offset": 134060,
+     "width": 8,
+     "stride": 4,
+     "channels": [
+      "L",
+      "R"
+     ]
+    },
+    "equipment": {
+     "offset": 136972,
+     "width": 36,
+     "stride": 12,
+     "channels": [
+      "dumbbell.L",
+      "dumbbell.R",
+      "bench-incline"
+     ]
+    }
+   }
+  },
+  {
+   "id": "dumbbell-bicep-curl",
+   "duration": 3,
+   "samples": 91,
+   "loop": true,
+   "source": {
+    "kind": "blender",
+    "file": "dumbbell-bicep-curl.blend (outside project)",
+    "frameStart": 1,
+    "blender": "4.3.2",
+    "blendSha256": "a41975f36ee5b1dbd2fd6b302a5a638cb61eaa95c63cb0fc7cd7209e55c3535f"
+   },
+   "equipment": {
+    "type": "dumbbell",
+    "objects": [
+     "dumbbell.L",
+     "dumbbell.R"
+    ]
+   },
+   "grips": {
+    "L": {
+     "type": "supinated",
+     "object": "dumbbell.L"
+    },
+    "R": {
+     "type": "supinated",
+     "object": "dumbbell.R"
+    }
+   },
+   "groupChannels": [
+    "biceps-brachii",
+    "brachialis",
+    "forearm"
+   ],
+   "phases": [
+    [
+     0,
+     "Curling"
+    ],
+    [
+     1.182,
+     "Top"
+    ],
+    [
+     1.44,
+     "Lowering"
+    ]
+   ],
+   "tracks": {
+    "bones": {
+     "offset": 150076,
+     "width": 84,
+     "stride": 12,
+     "channels": [
+      "root",
+      "Upper arm.L",
+      "Forearm.L",
+      "Hand.L",
+      "Upper arm.R",
+      "Forearm.R",
+      "Hand.R"
+     ]
+    },
+    "morph": {
+     "offset": 180652,
+     "width": 1,
+     "stride": 1,
+     "channels": [
+      "chest"
+     ]
+    },
+    "activation": {
+     "offset": 181016,
+     "width": 3,
+     "stride": 1,
+     "channels": [
+      "biceps-brachii",
+      "brachialis",
+      "forearm"
+     ]
+    },
+    "grips": {
+     "offset": 182108,
+     "width": 8,
+     "stride": 4,
+     "channels": [
+      "L",
+      "R"
+     ]
+    },
+    "equipment": {
+     "offset": 185020,
+     "width": 24,
+     "stride": 12,
+     "channels": [
+      "dumbbell.L",
+      "dumbbell.R"
+     ]
+    }
+   }
+  },
+  {
+   "id": "dumbbell-bench-press",
+   "duration": 3,
+   "samples": 91,
+   "loop": true,
+   "source": {
+    "kind": "blender",
+    "file": "dumbbell-bench-press.blend (outside project)",
+    "frameStart": 1,
+    "blender": "4.3.2",
+    "blendSha256": "1ade63df6e2a2dbf8a53a9b917a2a313f38d5b6793705c5124dd420f951fa02b"
+   },
+   "equipment": {
+    "type": "dumbbell",
+    "objects": [
+     "dumbbell.L",
+     "dumbbell.R",
+     "bench"
+    ]
+   },
+   "grips": {
+    "L": {
+     "type": "pronated",
+     "object": "dumbbell.L"
+    },
+    "R": {
+     "type": "pronated",
+     "object": "dumbbell.R"
+    }
+   },
+   "groupChannels": [
+    "pectoralis-major",
+    "deltoid",
+    "triceps-brachii"
+   ],
+   "phases": [
+    [
+     0,
+     "Lockout"
+    ],
+    [
+     0.045,
+     "Lowering"
+    ],
+    [
+     1.56,
+     "Bottom"
+    ],
+    [
+     1.77,
+     "Pressing"
+    ],
+    [
+     2.874,
+     "Lockout"
+    ]
+   ],
+   "tracks": {
+    "bones": {
+     "offset": 193756,
+     "width": 84,
+     "stride": 12,
+     "channels": [
+      "root",
+      "Upper arm.L",
+      "Forearm.L",
+      "Hand.L",
+      "Upper arm.R",
+      "Forearm.R",
+      "Hand.R"
+     ]
+    },
+    "morph": {
+     "offset": 224332,
+     "width": 1,
+     "stride": 1,
+     "channels": [
+      "chest"
+     ]
+    },
+    "activation": {
+     "offset": 224696,
+     "width": 3,
+     "stride": 1,
+     "channels": [
+      "pectoralis-major",
+      "deltoid",
+      "triceps-brachii"
+     ]
+    },
+    "grips": {
+     "offset": 225788,
+     "width": 8,
+     "stride": 4,
+     "channels": [
+      "L",
+      "R"
+     ]
+    },
+    "equipment": {
+     "offset": 228700,
+     "width": 36,
+     "stride": 12,
+     "channels": [
+      "dumbbell.L",
+      "dumbbell.R",
+      "bench"
+     ]
+    }
+   }
+  },
+  {
+   "id": "triceps-rope-pushdown",
+   "duration": 3,
+   "samples": 91,
+   "loop": true,
+   "source": {
+    "kind": "blender",
+    "file": "triceps-rope-pushdown.blend (outside project)",
+    "frameStart": 1,
+    "blender": "4.3.2",
+    "blendSha256": "80f016d9ecb4345f593371dc65d6507856ec0122babc927a1fe551e705816df4"
+   },
+   "equipment": {
+    "type": "cable",
+    "objects": [
+     "machine",
+     "weight-stack",
+     "cable",
+     "cable.L",
+     "cable.R",
+     "cable-junction",
+     "rope.L",
+     "rope.R"
+    ]
+   },
+   "grips": {
+    "L": {
+     "type": "rope",
+     "object": "rope.L"
+    },
+    "R": {
+     "type": "rope",
+     "object": "rope.R"
+    }
+   },
+   "groupChannels": [
+    "triceps-brachii",
+    "forearm",
+    "core"
+   ],
+   "phases": [
+    [
+     0,
+     "Extending"
+    ],
+    [
+     1.182,
+     "Hold"
+    ],
+    [
+     1.44,
+     "Returning"
+    ]
+   ],
+   "tracks": {
+    "bones": {
+     "offset": 241804,
+     "width": 84,
+     "stride": 12,
+     "channels": [
+      "root",
+      "Upper arm.L",
+      "Forearm.L",
+      "Hand.L",
+      "Upper arm.R",
+      "Forearm.R",
+      "Hand.R"
+     ]
+    },
+    "morph": {
+     "offset": 272380,
+     "width": 1,
+     "stride": 1,
+     "channels": [
+      "chest"
+     ]
+    },
+    "activation": {
+     "offset": 272744,
+     "width": 3,
+     "stride": 1,
+     "channels": [
+      "triceps-brachii",
+      "forearm",
+      "core"
+     ]
+    },
+    "grips": {
+     "offset": 273836,
+     "width": 8,
+     "stride": 4,
+     "channels": [
+      "L",
+      "R"
+     ]
+    },
+    "equipment": {
+     "offset": 276748,
+     "width": 96,
+     "stride": 12,
+     "channels": [
+      "machine",
+      "weight-stack",
+      "cable",
+      "cable.L",
+      "cable.R",
+      "cable-junction",
+      "rope.L",
+      "rope.R"
+     ]
+    }
+   }
+  },
+  {
+   "id": "machine-seated-row",
+   "duration": 3.4,
+   "samples": 103,
+   "loop": true,
+   "source": {
+    "kind": "blender",
+    "file": "machine-seated-row.blend (outside project)",
+    "frameStart": 1,
+    "blender": "4.3.2",
+    "blendSha256": "131c2262ecc37d492ca7ab37105a899ac54a3075cfb3f639fb7cc44a17074eee"
+   },
+   "equipment": {
+    "type": "machine",
+    "objects": [
+     "machine",
+     "weight-stack",
+     "cable",
+     "cable.L",
+     "cable.R",
+     "cable-junction",
+     "machine-handle.L",
+     "machine-handle.R"
+    ]
+   },
+   "grips": {
+    "L": {
+     "type": "neutral",
+     "object": "machine-handle.L"
+    },
+    "R": {
+     "type": "neutral",
+     "object": "machine-handle.R"
+    }
+   },
+   "groupChannels": [
+    "latissimus-dorsi",
+    "trapezius",
+    "biceps-brachii"
+   ],
+   "phases": [
+    [
+     0,
+     "Pulling"
+    ],
+    [
+     1.3396,
+     "Squeeze"
+    ],
+    [
+     1.632,
+     "Returning"
+    ]
+   ],
+   "tracks": {
+    "bones": {
+     "offset": 311692,
+     "width": 84,
+     "stride": 12,
+     "channels": [
+      "root",
+      "Upper arm.L",
+      "Forearm.L",
+      "Hand.L",
+      "Upper arm.R",
+      "Forearm.R",
+      "Hand.R"
+     ]
+    },
+    "morph": {
+     "offset": 346300,
+     "width": 1,
+     "stride": 1,
+     "channels": [
+      "chest"
+     ]
+    },
+    "activation": {
+     "offset": 346712,
+     "width": 3,
+     "stride": 1,
+     "channels": [
+      "latissimus-dorsi",
+      "trapezius",
+      "biceps-brachii"
+     ]
+    },
+    "grips": {
+     "offset": 347948,
+     "width": 8,
+     "stride": 4,
+     "channels": [
+      "L",
+      "R"
+     ]
+    },
+    "equipment": {
+     "offset": 351244,
+     "width": 96,
+     "stride": 12,
+     "channels": [
+      "machine",
+      "weight-stack",
+      "cable",
+      "cable.L",
+      "cable.R",
+      "cable-junction",
+      "machine-handle.L",
+      "machine-handle.R"
+     ]
+    }
+   }
+  }
+ ]
+}

@@ -1,0 +1,125 @@
+{
+  "description": "Made-up sample workout entries matching src/workout.json. Structure only: no reps or weights. Not live Hevy data.",
+  "source": "src/workout.json",
+  "live": false,
+  "units": {
+    "time": "seconds",
+    "distance": "meters",
+    "weight": "kilograms"
+  },
+  "entries": [
+    {
+      "entryId": "e1",
+      "exerciseId": "machine-seated-row",
+      "title": "Seated Row (Machine)",
+      "sets": [
+        {
+          "setId": "e1-s1",
+          "index": 1
+        },
+        {
+          "setId": "e1-s2",
+          "index": 2
+        },
+        {
+          "setId": "e1-s3",
+          "index": 3
+        }
+      ]
+    },
+    {
+      "entryId": "e2",
+      "exerciseId": "triceps-rope-pushdown",
+      "title": "Triceps Rope Pushdown",
+      "sets": [
+        {
+          "setId": "e2-s1",
+          "index": 1
+        },
+        {
+          "setId": "e2-s2",
+          "index": 2
+        }
+      ]
+    },
+    {
+      "entryId": "e3",
+      "exerciseId": "dumbbell-incline-bench-press",
+      "title": "Incline Bench Press (Dumbbell)",
+      "sets": [
+        {
+          "setId": "e3-s1",
+          "index": 1
+        },
+        {
+          "setId": "e3-s2",
+          "index": 2
+        }
+      ]
+    },
+    {
+      "entryId": "e4",
+      "exerciseId": "dumbbell-shoulder-press",
+      "title": "Shoulder Press (Dumbbell)",
+      "sets": [
+        {
+          "setId": "e4-s1",
+          "index": 1
+        },
+        {
+          "setId": "e4-s2",
+          "index": 2
+        },
+        {
+          "setId": "e4-s3",
+          "index": 3
+        }
+      ]
+    },
+    {
+      "entryId": "e5",
+      "exerciseId": "dumbbell-bench-press",
+      "title": "Bench Press (Dumbbell)",
+      "sets": [
+        {
+          "setId": "e5-s1",
+          "index": 1
+        },
+        {
+          "setId": "e5-s2",
+          "index": 2
+        },
+        {
+          "setId": "e5-s3",
+          "index": 3
+        }
+      ]
+    },
+    {
+      "entryId": "e6",
+      "exerciseId": "dumbbell-bicep-curl",
+      "title": "Bicep Curl (Dumbbell)",
+      "sets": [
+        {
+          "setId": "e6-s1",
+          "index": 1
+        },
+        {
+          "setId": "e6-s2",
+          "index": 2
+        }
+      ]
+    },
+    {
+      "entryId": "e7",
+      "exerciseId": "stretching",
+      "title": "Stretching",
+      "sets": [
+        {
+          "setId": "e7-s1",
+          "index": 1
+        }
+      ]
+    }
+  ]
+}

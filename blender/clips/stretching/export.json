@@ -1,0 +1,14 @@
+{
+ "id": "stretching", "loop": true, "frameStart": 1,
+ "rig": "Press controls", "root": "object:CTL_body_root",
+ "bones": {"Upper arm.L": "bone:Upper arm.L", "Forearm.L": "bone:Forearm.L", "Hand.L": "bone:Hand.L", "Upper arm.R": "bone:Upper arm.R", "Forearm.R": "bone:Forearm.R", "Hand.R": "bone:Hand.R"},
+ "morph": [{"channel": "chest", "object": "Chest.L", "key": 1}],
+ "activation": [
+  {"channel": "pectoralis-major", "object": "Activation controls", "property": "hevy_stretch_chest"},
+  {"channel": "deltoid", "object": "Activation controls", "property": "hevy_stretch_front_delts"},
+  {"channel": "biceps-brachii", "object": "Activation controls", "property": "hevy_stretch_biceps"}],
+ "equipment": {"type": "none", "objects": {}},
+ "grips": {"L": {"type": "open", "object": null, "frame": "bone:Hand.L", "offset": [0, 0, 0], "contact": 0},
+           "R": {"type": "open", "object": null, "frame": "bone:Hand.R", "offset": [0, 0, 0], "contact": 0}},
+ "phases": [[0, "Opening"], [1.6, "Hold"], [3.3000000000000003, "Closing"]]
+}

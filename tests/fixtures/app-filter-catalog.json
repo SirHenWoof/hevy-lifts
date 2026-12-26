@@ -1,0 +1,63 @@
+{
+  "fixture": "APP-05 filter expectations for the shipped sample catalog (src/workout.json). Not a workout; expected results only.",
+  "order": [
+    "machine-seated-row",
+    "triceps-rope-pushdown",
+    "dumbbell-incline-bench-press",
+    "dumbbell-shoulder-press",
+    "dumbbell-bench-press",
+    "dumbbell-bicep-curl",
+    "stretching"
+  ],
+  "sets": [
+    3,
+    2,
+    2,
+    3,
+    3,
+    2,
+    1
+  ],
+  "totalSets": 16,
+  "regions": {
+    "chest": {
+      "side": "front",
+      "primary": [
+        {
+          "id": "dumbbell-incline-bench-press",
+          "sets": 2
+        },
+        {
+          "id": "dumbbell-bench-press",
+          "sets": 3
+        }
+      ],
+      "primarySets": 5,
+      "assistingMustInclude": [
+        "dumbbell-shoulder-press"
+      ],
+      "stretching": [
+        "stretching"
+      ],
+      "neverPrimary": [
+        "stretching",
+        "dumbbell-shoulder-press"
+      ]
+    },
+    "lats": {
+      "side": "back",
+      "primary": [
+        {
+          "id": "machine-seated-row",
+          "sets": 3
+        }
+      ],
+      "primarySets": 3,
+      "assistingMustInclude": [],
+      "stretching": [],
+      "neverPrimary": [
+        "stretching"
+      ]
+    }
+  }
+}

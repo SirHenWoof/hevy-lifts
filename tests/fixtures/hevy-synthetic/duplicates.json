@@ -1,0 +1,15 @@
+{
+  "_synthetic": "Hand-authored synthetic fixture. Not real Hevy data. Same lift appears twice, non-adjacent and adjacent.",
+  "workouts": [
+    {
+      "id": "synthetic-duplicates",
+      "title": "Synthetic Duplicates",
+      "exercises": [
+        { "index": 0, "title": "Bicep Curl (Dumbbell)", "sets": [ { "index": 0, "reps": 10, "weight_kg": 8 } ] },
+        { "index": 1, "title": "Seated Row (Machine)", "sets": [ { "index": 0, "reps": 10, "weight_kg": 40 } ] },
+        { "index": 2, "title": "Bicep Curl (Dumbbell)", "sets": [ { "index": 0, "reps": 8, "weight_kg": 10 } ] },
+        { "index": 3, "title": "Bicep Curl (Dumbbell)", "sets": [ { "index": 0, "reps": 6, "weight_kg": 12 } ] }
+      ]
+    }
+  ]
+}

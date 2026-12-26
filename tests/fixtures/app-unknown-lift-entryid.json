@@ -1,0 +1,55 @@
+{
+  "fixture": "APP-05 synthetic workout with EXPLICIT entryIds (explicit-ID variant): the seven sample entries plus one lift whose exercise id is not in the catalog. Set counts only. The missing-ID variant is tests/fixtures/app-unknown-lift.json.",
+  "entries": [
+    {
+      "entryId": "x-u1",
+      "exerciseId": "machine-seated-row",
+      "title": "Seated Row (Machine)",
+      "sets": 3
+    },
+    {
+      "entryId": "x-u2",
+      "exerciseId": "triceps-rope-pushdown",
+      "title": "Triceps Rope Pushdown",
+      "sets": 2
+    },
+    {
+      "entryId": "x-u3",
+      "exerciseId": "dumbbell-incline-bench-press",
+      "title": "Incline Bench Press (Dumbbell)",
+      "sets": 2
+    },
+    {
+      "entryId": "x-u4",
+      "exerciseId": "dumbbell-shoulder-press",
+      "title": "Shoulder Press (Dumbbell)",
+      "sets": 3
+    },
+    {
+      "entryId": "x-u5",
+      "exerciseId": "dumbbell-bench-press",
+      "title": "Bench Press (Dumbbell)",
+      "sets": 3
+    },
+    {
+      "entryId": "x-u6",
+      "exerciseId": "dumbbell-bicep-curl",
+      "title": "Bicep Curl (Dumbbell)",
+      "sets": 2
+    },
+    {
+      "entryId": "x-u7",
+      "exerciseId": "stretching",
+      "title": "Stretching",
+      "sets": 1
+    },
+    {
+      "entryId": "x-u8",
+      "exerciseId": "app05-cable-crossover-no-motion",
+      "title": "Cable Crossover",
+      "detail": "Cable",
+      "sets": 2,
+      "unknown": true
+    }
+  ]
+}

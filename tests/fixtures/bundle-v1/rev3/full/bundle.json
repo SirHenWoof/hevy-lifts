@@ -1,0 +1,270 @@
+{
+ "schema": "hevy-clips/1",
+ "quality": "full",
+ "fps": 30,
+ "units": {
+  "time": "s",
+  "length": "m"
+ },
+ "axes": "blender-world: Z up, right-handed, meters (same space as src/geom.js and viewMatrix)",
+ "interpolation": "linear",
+ "matrix": "affine 3x4, column-major: x-axis xyz, y-axis xyz, z-axis xyz, translation xyz",
+ "generator": {
+  "tool": "blender/export_legacy_bundle.py fixture"
+ },
+ "clipsData": {
+  "file": "clips.bin",
+  "encoding": "float32le",
+  "bytes": 127152,
+  "sha256": "905b02fb6283bd15b60e2cdfae22de0e317808aef9ecce752650928b4568a2d6"
+ },
+ "mesh": {
+  "format": "hevy-asset/legacy",
+  "asset": "../../../../../blender/exports/full/asset.b64",
+  "names": "../../../../../blender/exports/full/names.json",
+  "assetSha256": "1814568af205d8a01ce9a713cc091b42c98107933cf9f4b088ecd6848c304d01",
+  "namesSha256": "3b07b526e5d5891c061c9a3814f3abbd2fb6e005ae365a883bebaba354d1eb27",
+  "parts": 259,
+  "legacyPoses": {
+   "samples": 91,
+   "width": 76,
+   "clip": "dumbbell-bench-press"
+  },
+  "bindings": {
+   "bench": [
+    "Bench | Upholstery",
+    "Bench | Frame"
+   ],
+   "dumbbell.L": [
+    "Dumbbell | L • plates & handle"
+   ],
+   "dumbbell.R": [
+    "Dumbbell | R • plates & handle"
+   ]
+  }
+ },
+ "clips": [
+  {
+   "id": "dumbbell-bench-press",
+   "duration": 3,
+   "samples": 91,
+   "loop": true,
+   "source": {
+    "kind": "legacy-asset",
+    "file": "blender/exports/mobile/asset.b64",
+    "assetSha256": "6b1ac4ad3fe503d03685b96060852a8a5d1ddaa68372ae668a6131f425c1c16c",
+    "origin": "blender/scenes/DumbbellPress-Activation.blend frames 1..91"
+   },
+   "equipment": {
+    "type": "dumbbell",
+    "objects": [
+     "dumbbell.L",
+     "dumbbell.R",
+     "bench"
+    ]
+   },
+   "grips": {
+    "L": {
+     "type": "pronated",
+     "object": "dumbbell.L"
+    },
+    "R": {
+     "type": "pronated",
+     "object": "dumbbell.R"
+    }
+   },
+   "groupChannels": [
+    "pectoralis-major",
+    "deltoid",
+    "triceps-brachii"
+   ],
+   "phases": [
+    [
+     0,
+     "Lockout"
+    ],
+    [
+     0.045,
+     "Lowering"
+    ],
+    [
+     1.56,
+     "Bottom"
+    ],
+    [
+     1.77,
+     "Pressing"
+    ],
+    [
+     2.874,
+     "Lockout"
+    ]
+   ],
+   "tracks": {
+    "bones": {
+     "offset": 0,
+     "width": 84,
+     "stride": 12,
+     "channels": [
+      "root",
+      "Upper arm.L",
+      "Forearm.L",
+      "Hand.L",
+      "Upper arm.R",
+      "Forearm.R",
+      "Hand.R"
+     ]
+    },
+    "morph": {
+     "offset": 30576,
+     "width": 1,
+     "stride": 1,
+     "channels": [
+      "chest"
+     ]
+    },
+    "activation": {
+     "offset": 30940,
+     "width": 3,
+     "stride": 1,
+     "channels": [
+      "pectoralis-major",
+      "deltoid",
+      "triceps-brachii"
+     ]
+    },
+    "grips": {
+     "offset": 32032,
+     "width": 8,
+     "stride": 4,
+     "channels": [
+      "L",
+      "R"
+     ]
+    },
+    "equipment": {
+     "offset": 34944,
+     "width": 36,
+     "stride": 12,
+     "channels": [
+      "dumbbell.L",
+      "dumbbell.R",
+      "bench"
+     ]
+    }
+   }
+  },
+  {
+   "id": "machine-seated-row",
+   "duration": 3.4,
+   "samples": 103,
+   "loop": true,
+   "source": {
+    "kind": "procedural-js",
+    "file": "src/kinematics.js",
+    "note": "Sampled from the JavaScript fallback; not a Blender export. Loop endpoint replaced by sample 0 to close seams: activation 0.0100."
+   },
+   "equipment": {
+    "type": "machine",
+    "objects": [
+     "machine",
+     "weight-stack",
+     "cable",
+     "cable.L",
+     "cable.R",
+     "cable-junction",
+     "machine-handle.L",
+     "machine-handle.R"
+    ]
+   },
+   "grips": {
+    "L": {
+     "type": "neutral",
+     "object": "machine-handle.L"
+    },
+    "R": {
+     "type": "neutral",
+     "object": "machine-handle.R"
+    }
+   },
+   "groupChannels": [
+    "latissimus-dorsi",
+    "trapezius",
+    "biceps-brachii"
+   ],
+   "phases": [
+    [
+     0,
+     "Pulling"
+    ],
+    [
+     1.3396,
+     "Squeeze"
+    ],
+    [
+     1.632,
+     "Returning"
+    ]
+   ],
+   "tracks": {
+    "bones": {
+     "offset": 48048,
+     "width": 84,
+     "stride": 12,
+     "channels": [
+      "root",
+      "Upper arm.L",
+      "Forearm.L",
+      "Hand.L",
+      "Upper arm.R",
+      "Forearm.R",
+      "Hand.R"
+     ]
+    },
+    "morph": {
+     "offset": 82656,
+     "width": 1,
+     "stride": 1,
+     "channels": [
+      "chest"
+     ]
+    },
+    "activation": {
+     "offset": 83068,
+     "width": 3,
+     "stride": 1,
+     "channels": [
+      "latissimus-dorsi",
+      "trapezius",
+      "biceps-brachii"
+     ]
+    },
+    "grips": {
+     "offset": 84304,
+     "width": 8,
+     "stride": 4,
+     "channels": [
+      "L",
+      "R"
+     ]
+    },
+    "equipment": {
+     "offset": 87600,
+     "width": 96,
+     "stride": 12,
+     "channels": [
+      "machine",
+      "weight-stack",
+      "cable",
+      "cable.L",
+      "cable.R",
+      "cable-junction",
+      "machine-handle.L",
+      "machine-handle.R"
+     ]
+    }
+   }
+  }
+ ],
+ "note": "FIXTURE. dumbbell-bench-press is converted from the checked-in legacy asset; any other clip is labelled by source.kind (procedural-js = sampled from src/kinematics.js, not exported from Blender)."
+}

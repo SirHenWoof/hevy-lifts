@@ -1,0 +1,148 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#030c1b">
+<title>Sample upper body · Workout replay</title>
+<style>
+/* STYLES */
+</style>
+</head>
+<body>
+<div id="lift-replay">
+ <div class="rcol rmain">
+ <section class="repstage" aria-label="Sample upper body workout">
+  <div class="rhead">
+   <div class="rmeta">Sample workout <span>·</span> <strong class="counter">5 of 7</strong></div>
+   <div class="rchooser">
+    <button class="prev" type="button" aria-label="Previous exercise"><span class="symbol" aria-hidden="true">‹</span></button>
+    <div class="rpicker">
+     <h2><span class="rtitle">Bench Press</span><span class="symbol" aria-hidden="true">⌄</span></h2>
+     <div class="equipment">Dumbbell · 1 set</div>
+     <select class="choose" aria-label="Choose exercise">
+      <!-- MENU -->
+     </select>
+    </div>
+    <button class="next" type="button" aria-label="Next exercise"><span class="symbol" aria-hidden="true">›</span></button>
+   </div>
+  </div>
+  <div class="stagebox">
+  <div class="vision" role="img" aria-label="Animated dumbbell bench press with simulated muscle activation">
+   <canvas class="glscene" width="420" height="304" aria-hidden="true"></canvas>
+   <canvas class="soft" width="420" height="304" aria-hidden="true" hidden></canvas>
+   <div class="loading" role="status">Preparing the model…</div>
+  </div>
+  <div class="rsource" hidden>Showing built-in motion</div>
+  <div class="rnotice" role="status" aria-live="polite"></div>
+  </div>
+  <div class="views" role="group" aria-label="Choose camera view">
+    <button type="button" data-view="0" aria-pressed="true">Overhead</button>
+    <button type="button" data-view="1" aria-pressed="false">Side</button>
+    <button type="button" data-view="2" aria-pressed="false">Front</button>
+    <button type="button" data-view="3" aria-pressed="false" aria-label="Rotate 360 degrees">360°</button>
+  </div>
+  <div class="playback">
+   <button type="button" class="play" aria-label="Pause"><span class="rplay" hidden><span class="symbol" aria-hidden="true">Play</span></span><span class="rpause"><span class="symbol" aria-hidden="true">Pause</span></span></button>
+   <div class="rline">
+    <label for="rep-position"><span class="rphase">Pressing</span><span class="rclock">2.0 / 3.0 s</span></label>
+    <input id="rep-position" aria-label="Position in repetition" type="range" min="0" max="3000" step="1" value="2000">
+   </div>
+   <button type="button" class="speed" aria-label="Speed 1 times. Switch to half speed">1×</button>
+  </div>
+  <div class="rstats">
+   <div class="rmheading"><span>Simulated activation</span><button type="button" class="rall" hidden>Show all</button></div>
+   <div class="rmuscles" role="group" aria-label="Isolate a muscle group">
+    <button type="button" data-part="1" aria-pressed="false"><span>Chest</span><span class="track"><span></span></span><span class="rlower" hidden><span class="rlname"></span><span class="track"><span></span></span></span></button>
+    <button type="button" data-part="2" aria-pressed="false"><span>Front delts</span><span class="track"><span></span></span></button>
+    <button type="button" data-part="3" aria-pressed="false"><span>Triceps</span><span class="track"><span></span></span></button>
+   </div>
+  </div>
+  <section class="wlist" aria-label="Workout list"></section>
+ </section>
+ </div>
+ <div class="rcol rside">
+  <div class="bodymap" role="region" aria-label="Body map muscle filter"></div>
+ </div>
+</div>
+
+<script>
+(function startReplay(){
+'use strict';
+const root=document.getElementById('lift-replay');
+if(!root){if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',startReplay,{once:true});return}
+if(root.getAttribute('data-ready')==='yes')return;
+const canvas=root.querySelector('.glscene'),soft=root.querySelector('.soft'),stage=root.querySelector('.vision');
+if(!canvas||!soft||!stage)return;
+root.setAttribute('data-ready','yes');
+const load=root.querySelector('.loading');
+try{
+const payload=__PACKED__;
+/*__DECODER__*/
+/*__GPU__*/
+/*__CPU__*/
+/*__STATE__*/
+// Row keys: player.js and list.js both use entryId when present and unused, else id#occurrence
+// (+'~' on collision). Both read entryId from these exercises objects, normalised once here:
+// none present -> nothing invented (id#occurrence); else keep unique own IDs and give absent or
+// duplicated ones 'e<N>' (N=position+1 if free, else the smallest N not held by any entry).
+function alignEntryIds(list){
+ const own=list.map(e=>e&&((typeof e.entryId==='string'&&e.entryId!=='')||typeof e.entryId==='number')?String(e.entryId):null);
+ if(!own.some(Boolean))return own;
+ const reserved=new Set(own.filter(Boolean)),used=new Set();
+ return own.map((k,i)=>{
+  if(k&&!used.has(k)){used.add(k);return k}
+  const free=n=>!used.has('e'+n)&&!reserved.has('e'+n);
+  let n=i+1;
+  if(!free(n))for(n=1;!free(n);n++);
+  used.add('e'+n);return 'e'+n;
+ });
+}
+{const ids=alignEntryIds(exercises);
+ exercises.forEach((e,i)=>{if(e&&ids[i]!==null&&e.entryId!==ids[i])exercises[i]=Object.assign({},e,{entryId:ids[i]})});}
+/*__PLAYER__*/
+/*__MODULES__*/
+/*__CATALOG__*/
+// Mount contract: Module.mount(node, store, catalog). catalog is the build-time catalog.cjs
+// forList() object {exercises (with muscles), entries, clips}, or {exercises} if it is absent.
+// Each mount is isolated so a module failure leaves the replay running; empty nodes stay hidden.
+// Entries follow the exercises this page carries (order, duplicates, unknown IDs); muscles and
+// clips come from the build-time catalog by stable ID. Unknown IDs get no muscles and no clip.
+function browseCatalog(){
+ if(!hevyCatalog)return {exercises:exercises};
+ const known=new Map(hevyCatalog.exercises.map(e=>[e.id,e]));
+ const titles=new Map(hevyCatalog.entries.map((e,i)=>[i+'|'+e.exerciseId,e.title]));
+ const defs=[],seen=new Set();
+ const entries=exercises.map((e,i)=>{
+  const id=String(e&&e.id),k=known.get(id);
+  if(!seen.has(id)){seen.add(id);defs.push(k?Object.assign({},k,e,{muscles:k.muscles,category:k.category}):Object.assign({},e))}
+  const sets=Array.isArray(e.sets)?e.sets.length:e.sets;
+  const row={exerciseId:id,title:titles.get(i+'|'+id)||e.title,sets};
+  if(e&&e.entryId!=null)row.entryId=String(e.entryId); // already normalised by alignEntryIds
+  return row;
+ });
+ return {exercises:defs,entries:entries,clips:hevyCatalog.clips};
+}
+(function mountModules(){
+ const hevy=root.__hevy;
+ if(!hevy||!hevy.state)return;
+ const found={HevyList:typeof HevyList!=='undefined'?HevyList:null,HevyMap:typeof HevyMap!=='undefined'?HevyMap:null};
+ hevy.mounted=hevy.mounted||{};
+ for(const [name,query] of [['HevyList','.wlist'],['HevyMap','.bodymap']]){
+  const mod=found[name],node=root.querySelector(query);
+  if(!mod||typeof mod.mount!=='function'||!node||hevy.mounted[name])continue;
+  // The list owns the grouped Primary/Assisting/Stretching results, so the map renders none.
+  const catalog=browseCatalog();
+  try{hevy.mounted[name]=name==='HevyMap'?mod.mount(node,hevy.state,catalog,{results:false}):mod.mount(node,hevy.state,catalog)}
+  catch(err){console.error(name+' failed to mount',err)}
+ }
+})();
+}catch(err){
+ load.hidden=false;
+ load.textContent='Unable to display the model.';
+ console.error(err);
+}
+})();
+</script>
+</body>
+</html>

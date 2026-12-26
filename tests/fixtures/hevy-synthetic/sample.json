@@ -1,0 +1,156 @@
+{
+  "_synthetic": "Hand-authored synthetic fixture. Not real Hevy data. Numbers are arbitrary.",
+  "workouts": [
+    {
+      "id": "synthetic-sample",
+      "title": "Synthetic sample",
+      "start_time": "2026-01-06T18:00:00Z",
+      "exercises": [
+        {
+          "index": 0,
+          "title": "Seated Row (Machine)",
+          "exercise_template_id": "SYNTH-ROW",
+          "sets": [
+            {
+              "index": 0,
+              "type": "normal",
+              "reps": 12,
+              "weight_kg": 40
+            },
+            {
+              "index": 1,
+              "type": "normal",
+              "reps": 10,
+              "weight_kg": 45
+            },
+            {
+              "index": 2,
+              "type": "normal",
+              "reps": 8,
+              "weight_kg": 50
+            }
+          ]
+        },
+        {
+          "index": 1,
+          "title": "Triceps Rope Pushdown",
+          "exercise_template_id": "SYNTH-PUSHDOWN",
+          "sets": [
+            {
+              "index": 0,
+              "type": "normal",
+              "reps": 15,
+              "weight_kg": 20
+            },
+            {
+              "index": 1,
+              "type": "normal",
+              "reps": 12,
+              "weight_kg": 22.5
+            }
+          ]
+        },
+        {
+          "index": 2,
+          "title": "Incline Bench Press (Dumbbell)",
+          "exercise_template_id": "SYNTH-INCLINE",
+          "sets": [
+            {
+              "index": 0,
+              "type": "warmup",
+              "reps": 12,
+              "weight_kg": 10
+            },
+            {
+              "index": 1,
+              "type": "normal",
+              "reps": 10,
+              "weight_kg": 16
+            }
+          ]
+        },
+        {
+          "index": 3,
+          "title": "Shoulder Press (Dumbbell)",
+          "exercise_template_id": "SYNTH-SHOULDER",
+          "sets": [
+            {
+              "index": 0,
+              "type": "normal",
+              "reps": 10,
+              "weight_kg": 12
+            },
+            {
+              "index": 1,
+              "type": "normal",
+              "reps": 10,
+              "weight_kg": 12
+            },
+            {
+              "index": 2,
+              "type": "normal",
+              "reps": 10,
+              "weight_kg": 12
+            }
+          ]
+        },
+        {
+          "index": 4,
+          "title": "Bench Press (Dumbbell)",
+          "exercise_template_id": "SYNTH-BENCH",
+          "sets": [
+            {
+              "index": 0,
+              "type": "normal",
+              "reps": 10,
+              "weight_kg": 20
+            },
+            {
+              "index": 1,
+              "type": "normal",
+              "reps": 10,
+              "weight_kg": 20
+            },
+            {
+              "index": 2,
+              "type": "normal",
+              "reps": 10,
+              "weight_kg": 20
+            }
+          ]
+        },
+        {
+          "index": 5,
+          "title": "Bicep Curl (Dumbbell)",
+          "exercise_template_id": "SYNTH-CURL",
+          "sets": [
+            {
+              "index": 0,
+              "type": "normal",
+              "reps": 12,
+              "weight_kg": 8
+            },
+            {
+              "index": 1,
+              "type": "normal",
+              "reps": 10,
+              "weight_kg": 9
+            }
+          ]
+        },
+        {
+          "index": 6,
+          "title": "Stretching",
+          "exercise_template_id": "SYNTH-STRETCH",
+          "sets": [
+            {
+              "index": 0,
+              "type": "normal",
+              "duration_seconds": 300
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

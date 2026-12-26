@@ -1,0 +1,119 @@
+{
+  "fixture": "APP-05 synthetic workout with EXPLICIT entryIds (explicit-ID variant). Duplicates reuse a stable exercise id; every row has its own entryId. Set counts only, no reps or weights. The missing-ID variant is tests/fixtures/app-duplicate-exercise.json.",
+  "variants": {
+    "appended": {
+      "comment": "Seven sample entries in display order, then incline again with 2 sets.",
+      "duplicateIndices": [
+        2,
+        7
+      ],
+      "entries": [
+        {
+          "entryId": "x-a1",
+          "exerciseId": "machine-seated-row",
+          "title": "Seated Row (Machine)",
+          "sets": 3
+        },
+        {
+          "entryId": "x-a2",
+          "exerciseId": "triceps-rope-pushdown",
+          "title": "Triceps Rope Pushdown",
+          "sets": 2
+        },
+        {
+          "entryId": "x-a3",
+          "exerciseId": "dumbbell-incline-bench-press",
+          "title": "Incline Bench Press (Dumbbell)",
+          "sets": 2
+        },
+        {
+          "entryId": "x-a4",
+          "exerciseId": "dumbbell-shoulder-press",
+          "title": "Shoulder Press (Dumbbell)",
+          "sets": 3
+        },
+        {
+          "entryId": "x-a5",
+          "exerciseId": "dumbbell-bench-press",
+          "title": "Bench Press (Dumbbell)",
+          "sets": 3
+        },
+        {
+          "entryId": "x-a6",
+          "exerciseId": "dumbbell-bicep-curl",
+          "title": "Bicep Curl (Dumbbell)",
+          "sets": 2
+        },
+        {
+          "entryId": "x-a7",
+          "exerciseId": "stretching",
+          "title": "Stretching",
+          "sets": 1
+        },
+        {
+          "entryId": "x-a8",
+          "exerciseId": "dumbbell-incline-bench-press",
+          "title": "Incline Bench Press (Dumbbell)",
+          "sets": 2
+        }
+      ]
+    },
+    "reordered": {
+      "comment": "Bench inserted at position 2 as well as its usual place, shifting later entries.",
+      "duplicateIndices": [
+        1,
+        5
+      ],
+      "entries": [
+        {
+          "entryId": "x-r1",
+          "exerciseId": "machine-seated-row",
+          "title": "Seated Row (Machine)",
+          "sets": 3
+        },
+        {
+          "entryId": "x-r2",
+          "exerciseId": "dumbbell-bench-press",
+          "title": "Bench Press (Dumbbell)",
+          "sets": 1
+        },
+        {
+          "entryId": "x-r3",
+          "exerciseId": "triceps-rope-pushdown",
+          "title": "Triceps Rope Pushdown",
+          "sets": 2
+        },
+        {
+          "entryId": "x-r4",
+          "exerciseId": "dumbbell-incline-bench-press",
+          "title": "Incline Bench Press (Dumbbell)",
+          "sets": 2
+        },
+        {
+          "entryId": "x-r5",
+          "exerciseId": "dumbbell-shoulder-press",
+          "title": "Shoulder Press (Dumbbell)",
+          "sets": 3
+        },
+        {
+          "entryId": "x-r6",
+          "exerciseId": "dumbbell-bench-press",
+          "title": "Bench Press (Dumbbell)",
+          "sets": 1
+        },
+        {
+          "entryId": "x-r7",
+          "exerciseId": "dumbbell-bicep-curl",
+          "title": "Bicep Curl (Dumbbell)",
+          "sets": 2
+        },
+        {
+          "entryId": "x-r8",
+          "exerciseId": "stretching",
+          "title": "Stretching",
+          "sets": 1
+        }
+      ]
+    }
+  }
+}

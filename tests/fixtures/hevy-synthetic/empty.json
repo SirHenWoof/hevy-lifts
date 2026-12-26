@@ -1,0 +1,6 @@
+{
+  "_synthetic": "Hand-authored synthetic fixture. Not real Hevy data. One workout with zero exercises.",
+  "workouts": [
+    { "id": "synthetic-empty", "title": "Synthetic Empty", "exercises": [] }
+  ]
+}

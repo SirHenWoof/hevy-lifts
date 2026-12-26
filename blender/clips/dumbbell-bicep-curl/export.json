@@ -1,0 +1,14 @@
+{
+ "id": "dumbbell-bicep-curl", "loop": true, "frameStart": 1,
+ "rig": "Press controls", "root": "object:CTL_body_root",
+ "bones": {"Upper arm.L": "bone:Upper arm.L", "Forearm.L": "bone:Forearm.L", "Hand.L": "bone:Hand.L", "Upper arm.R": "bone:Upper arm.R", "Forearm.R": "bone:Forearm.R", "Hand.R": "bone:Hand.R"},
+ "morph": [{"channel": "chest", "object": "Press controls", "property": "morph_biceps"}],
+ "activation": [
+  {"channel": "biceps-brachii", "object": "Activation controls", "property": "hevy_act_biceps"},
+  {"channel": "brachialis", "object": "Activation controls", "property": "hevy_act_brachialis"},
+  {"channel": "forearm", "object": "Activation controls", "property": "hevy_act_forearms"}],
+ "equipment": {"type": "dumbbell", "objects": {"dumbbell.L": "bone:Hand.L", "dumbbell.R": "bone:Hand.R"}},
+ "grips": {"L": {"type": "supinated", "object": "dumbbell.L", "frame": "bone:Hand.L", "offset": [0, 0, 0], "contact": 1},
+           "R": {"type": "supinated", "object": "dumbbell.R", "frame": "bone:Hand.R", "offset": [0, 0, 0], "contact": 1}},
+ "phases": [[0, "Curling"], [1.182, "Top"], [1.44, "Lowering"]]
+}

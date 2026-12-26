@@ -1,0 +1,14 @@
+{
+ "id": "dumbbell-shoulder-press", "loop": true, "frameStart": 1,
+ "rig": "Press controls", "root": "object:CTL_body_root",
+ "bones": {"Upper arm.L": "bone:Upper arm.L", "Forearm.L": "bone:Forearm.L", "Hand.L": "bone:Hand.L", "Upper arm.R": "bone:Upper arm.R", "Forearm.R": "bone:Forearm.R", "Hand.R": "bone:Hand.R"},
+ "morph": [{"channel": "chest", "object": "Chest.L", "key": 1}],
+ "activation": [
+  {"channel": "deltoid", "object": "Activation controls", "property": "hevy_act_delts"},
+  {"channel": "triceps-brachii", "object": "Activation controls", "property": "hevy_act_triceps"},
+  {"channel": "pectoralis-major", "object": "Activation controls", "property": "hevy_act_upper_chest"}],
+ "equipment": {"type": "dumbbell", "objects": {"dumbbell.L": "bone:Hand.L", "dumbbell.R": "bone:Hand.R"}},
+ "grips": {"L": {"type": "pronated", "object": "dumbbell.L", "frame": "bone:Hand.L", "offset": [0, 0, 0], "contact": 1},
+           "R": {"type": "pronated", "object": "dumbbell.R", "frame": "bone:Hand.R", "offset": [0, 0, 0], "contact": 1}},
+ "phases": [[0, "Pressing"], [1.182, "Top"], [1.44, "Lowering"]]
+}

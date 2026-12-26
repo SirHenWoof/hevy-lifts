@@ -1,0 +1,37 @@
+{
+  "_comment": "Synthetic privacy patterns for tests/data.cjs. Contains no real keys.",
+  "secretPatterns": [
+    { "id": "api-key-assignment", "regex": "[\"']?api[-_]?key[\"']?\\s*[:=]\\s*[\"']?([A-Za-z0-9._~+/-]{8,})", "flags": "gi" },
+    { "id": "hevy-env-assignment", "regex": "HEVY[A-Z_]*(?:KEY|TOKEN|SECRET)\\s*[:=]\\s*[\"']?([A-Za-z0-9._~+/-]{8,})", "flags": "g" },
+    { "id": "bearer-token", "regex": "\\bBearer\\s+([A-Za-z0-9._~+/-]{16,})", "flags": "g" },
+    { "id": "uuid-in-header", "regex": "(?:api[-_]?key|authorization|x-api-key|headers?)[^\\n]{0,80}?\\b([0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12})\\b", "flags": "gi" }
+  ],
+  "placeholderValues": [
+    "00000000-0000-0000-0000-000000000000",
+    "SYNTHETIC",
+    "synthetic",
+    "REDACTED",
+    "redacted",
+    "placeholder",
+    "your-api-key",
+    "process.env",
+    "process.env.HEVY_API_KEY",
+    "HEVY_API_KEY",
+    "apiKey",
+    "api_key",
+    "undefined",
+    "null"
+  ],
+  "clientNetworkPatterns": [
+    { "id": "fetch", "regex": "\\bfetch\\s*\\(" },
+    { "id": "xhr", "regex": "\\bXMLHttpRequest\\b" },
+    { "id": "websocket", "regex": "\\bWebSocket\\s*\\(" },
+    { "id": "eventsource", "regex": "\\bEventSource\\s*\\(" },
+    { "id": "beacon", "regex": "\\bsendBeacon\\s*\\(" },
+    { "id": "absolute-url", "regex": "\\b(?:https?|wss?)://(?!www\\.w3\\.org/)[A-Za-z0-9.-]+" },
+    { "id": "hevy-host", "regex": "api\\.hevyapp\\.com" },
+    { "id": "api-key-header", "regex": "[\"']api-key[\"']" }
+  ],
+  "localPathPattern": { "id": "absolute-home-path", "regex": "(?:/Users/|/home/|C:\\\\Users\\\\)[^/\\\\\\s\"']+", "flags": "g" },
+  "envNamesToScrub": "(KEY|TOKEN|SECRET|PASSWORD|HEVY)"
+}

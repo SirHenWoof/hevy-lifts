@@ -1,0 +1,74 @@
+{
+  "schema": "hevy-clips/1",
+  "fps": 30,
+  "exerciseIds": [
+    "stretching",
+    "dumbbell-shoulder-press",
+    "dumbbell-incline-bench-press",
+    "dumbbell-bicep-curl",
+    "dumbbell-bench-press",
+    "triceps-rope-pushdown",
+    "machine-seated-row"
+  ],
+  "bones": ["root", "Upper arm.L", "Forearm.L", "Hand.L", "Upper arm.R", "Forearm.R", "Hand.R"],
+  "boneLegacySlot": {"root": 0, "Upper arm.L": 1, "Forearm.L": 2, "Hand.L": 3, "Upper arm.R": 4, "Forearm.R": 5, "Hand.R": 6},
+  "segmentLengths": {"Upper arm": 0.322, "Forearm": 0.352},
+  "morphChannels": ["chest"],
+  "activationChannels": [
+    {"id": "pectoralis-major", "label": "Chest", "legacy": "muscle_group=chest (group 1)"},
+    {"id": "pectoralis-major-clavicular", "label": "Upper chest", "legacy": "muscle_group=chest (group 1), split-chest upper value; see splitChest"},
+    {"id": "pectoralis-major-sternal", "label": "Lower chest", "legacy": "muscle_group=chest (group 1), split-chest lower value; see splitChest"},
+    {"id": "deltoid", "label": "Delts", "legacy": "muscle_group=shoulders (group 2), static part weights: posterior .29, middle .61"},
+    {"id": "triceps-brachii", "label": "Triceps", "legacy": "muscle_group=triceps (group 3)"},
+    {"id": "biceps-brachii", "label": "Biceps", "legacy": "parts named Biceps* on a non-root bone"},
+    {"id": "brachialis", "label": "Brachialis", "legacy": "parts named Brachialis.*"},
+    {"id": "forearm", "label": "Forearms", "legacy": "parts on Forearm.L/R bones (legacy idx 2/5)"},
+    {"id": "latissimus-dorsi", "label": "Lats", "legacy": "parts named Latissimus*"},
+    {"id": "trapezius", "label": "Upper back", "legacy": "parts named Trapezius*"},
+    {"id": "core", "label": "Core", "legacy": "parts named Rectus abdominis* or External oblique*"}
+  ],
+  "splitChest": {
+    "clips": ["dumbbell-incline-bench-press"],
+    "upper": "pectoralis-major-clavicular",
+    "lower": "pectoralis-major-sternal",
+    "replaces": "pectoralis-major",
+    "activationOrder": ["pectoralis-major-clavicular", "deltoid", "triceps-brachii", "pectoralis-major-sternal"],
+    "field": "w = max(.52, min(1, 1-5*(y+.25))) on rest-pose mesh y; s = (w-.52)/.48; chest = lower + (upper-lower)*s",
+    "defaultLower": "0.52 * upper"
+  },
+  "equipmentTypes": ["dumbbell", "cable", "machine", "none"],
+  "equipmentObjects": [
+    {"name": "dumbbell.L", "legacySlot": 3, "note": "geometry frame = Hand.L in the legacy mesh"},
+    {"name": "dumbbell.R", "legacySlot": 6, "note": "geometry frame = Hand.R in the legacy mesh"},
+    {"name": "bench", "legacySlot": 7, "note": "flat bench, static; legacy mesh parts 'Bench | *' are world space"},
+    {"name": "bench-incline", "legacySlot": 7, "note": "30 degree incline bench, static (procedural in src/equipment.js)"},
+    {"name": "machine", "legacySlot": 7, "note": "row machine or cable tower frame, static"},
+    {"name": "weight-stack", "legacySlot": 8, "note": "moving selector plates"},
+    {"name": "cable", "legacySlot": 9, "note": "wire from pulley to junction; z axis spans the wire (non-unit)"},
+    {"name": "cable.L", "legacySlot": 10, "note": "left rope strand or handle strap; z axis spans it (non-unit)"},
+    {"name": "cable.R", "legacySlot": 11, "note": "right rope strand or handle strap; z axis spans it (non-unit)"},
+    {"name": "cable-junction", "legacySlot": 12, "note": "rope or handle junction point"},
+    {"name": "rope.L", "legacySlot": 3, "note": "rope end held by the left hand"},
+    {"name": "rope.R", "legacySlot": 6, "note": "rope end held by the right hand"},
+    {"name": "machine-handle.L", "legacySlot": 3, "note": "left half of the row handle"},
+    {"name": "machine-handle.R", "legacySlot": 6, "note": "right half of the row handle"}
+  ],
+  "requiredEquipment": {
+    "dumbbell": ["dumbbell.L", "dumbbell.R"],
+    "cable": ["cable", "cable-junction"],
+    "machine": ["machine"],
+    "none": []
+  },
+  "requiredEquipmentByClip": {
+    "triceps-rope-pushdown": ["weight-stack", "cable", "cable.L", "cable.R", "cable-junction"],
+    "machine-seated-row": ["weight-stack", "cable", "cable.L", "cable.R", "cable-junction"]
+  },
+  "gripTypes": ["pronated", "neutral", "supinated", "rope", "open"],
+  "tracks": {
+    "bones": {"stride": 12, "required": true},
+    "morph": {"stride": 1, "required": true},
+    "activation": {"stride": 1, "required": true},
+    "grips": {"stride": 4, "required": true, "channels": ["L", "R"], "fields": ["x", "y", "z", "contact"]},
+    "equipment": {"stride": 12, "required": true}
+  }
+}

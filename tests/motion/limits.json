@@ -1,0 +1,30 @@
+{
+  "_note": "Units: metres, seconds, fraction of a loop. Derived 2026-12-20 from the shipped motion (legacy bench + src/kinematics.js) with roughly 2x margin; handTravel windows are 0.6x..1.5x the reference peak hand displacement from the first sample. minRootFromIdentity: largest element distance between a non-bench root and identity; the closest shipped pose is the incline at 0.5 (sin 30 degrees).",
+  "default": {
+    "seamEpsilon": 0.001,
+    "lengthTolerance": 0.001,
+    "lengthSpread": 0.0005,
+    "orthoTolerance": 0.001,
+    "symmetryTolerance": 0.01,
+    "maxJointSpeed": 2.0,
+    "maxVelocityJump": 0.008,
+    "minHandHeight": 0.05,
+    "gripDrift": 0.002,
+    "minStackTravel": 0.05,
+    "minStackCorr": 0.9,
+    "minActivationRange": 0.3,
+    "maxPhaseShift": 0.08,
+    "minRootFromIdentity": 0.1,
+    "benchRootTolerance": 0.000001
+  },
+  "exercises": {
+    "stretching": {"handTravel": [0.55, 1.45]},
+    "dumbbell-shoulder-press": {"handTravel": [0.30, 0.80]},
+    "dumbbell-incline-bench-press": {"handTravel": [0.25, 0.65]},
+    "dumbbell-bicep-curl": {"handTravel": [0.38, 0.97]},
+    "dumbbell-bench-press": {"handTravel": [0.30, 0.75]},
+    "triceps-rope-pushdown": {"handTravel": [0.30, 0.78]},
+    "machine-seated-row": {"handTravel": [0.23, 0.60]}
+  },
+  "benchGoldenEpsilon": 0.0001
+}

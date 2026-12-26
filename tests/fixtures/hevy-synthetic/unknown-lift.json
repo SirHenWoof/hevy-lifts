@@ -1,0 +1,15 @@
+{
+  "_synthetic": "Hand-authored synthetic fixture. Not real Hevy data. Contains unsupported lifts, including a different equipment variant of a supported movement.",
+  "workouts": [
+    {
+      "id": "synthetic-unknown",
+      "title": "Synthetic Unknown Lift",
+      "exercises": [
+        { "index": 0, "title": "Bench Press (Dumbbell)", "sets": [ { "index": 0, "reps": 10, "weight_kg": 20 } ] },
+        { "index": 1, "title": "Bench Press (Barbell)", "exercise_template_id": "SYNTH-UNMAPPED", "sets": [ { "index": 0, "reps": 5, "weight_kg": 60 } ] },
+        { "index": 2, "title": "Synthetic Mystery Lift", "sets": [ { "index": 0, "reps": 9 } ] },
+        { "index": 3, "sets": [ { "index": 0, "reps": 3, "weight_kg": 5 } ] }
+      ]
+    }
+  ]
+}
